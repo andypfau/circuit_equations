@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "circuit_equations"
+version = "0.1.0"
+description = "A python-based tool that extracts equations from electrical circuits."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "graphviz",
+    "plotly",
+    "numpy",
+    "scipy",
+    "sympy",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["lib"]

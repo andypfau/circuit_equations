@@ -1,5 +1,14 @@
-**/.mypy_cache
-**/__pycache__
+# Python cache
+**/__pycache__/
+**/.mypy_pycache/
 **/.coverage
-.vscode/*
+
+# Python environment
+.venv/
+uv.lock
+
+# artifacts and experiments
 sandbox/*
+
+# IDE
+.vscode/
