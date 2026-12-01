@@ -35,15 +35,12 @@ This project is not intended to be a competition to a full circuit simulator. It
 
 ## Requirements
 
-Use the environment in `pipenv/` with [Pipenv](https://pipenv.pypa.io/):
+Use the environment described in `pyproject.toml` with [uv](https://docs.astral.sh/uv/); just run
 ```bash
-cd pipenv
-python -m pipenv source
+uv sync
 ```
 
-If you don't want to use Pipenv, you can also check out the required Python packets in the "packages" section of `pipenv/Pipfile`.
-
-Tested with python 3.14.
+If you don't want to use uv, you can also check out the required Python packets in the "dependencies" key of `pyproject.toml`. Tested with python 3.14.
 
 
 ## Details
